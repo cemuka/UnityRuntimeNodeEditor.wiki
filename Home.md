@@ -647,7 +647,7 @@ Check out `SignalSystem.cs` for more events.
 You may want to change graph visuals and nest more visual objects by modifiying the template prefab at `RuntimeNodeEditor/Prefabs/Templates/NodeTemplatePrefab`. 
 
 <!-- ![serialized](../../img/graph-template.png) -->
-[[https://github.com/cemuka/UnityRuntimeNodeEditor/blob/master/img/grapg-template.png|alt=ctx]]
+[[https://github.com/cemuka/UnityRuntimeNodeEditor/blob/master/img/graph-template.png|alt=ctx]]
 
 ## How to serialize a graph
 
